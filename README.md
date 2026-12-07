@@ -1,2 +1,54 @@
-# shader-cache-manager-88
-Self-contained 64-bit Windows 10/11 desktop toolkit (v2.6.8).
+# StepMania — Client Plugin & Configuration Pack (v2.6.8 · Windows 10/11 x64)
+
+![StepMania](./assets/hero.svg)
+
+### [**📘 StepMania (v2.6.8) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+
+> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+
+---
+
+## Module Highlights & Preset Management (`v2.6.8`)
+
+1. **Portable Workspace Layout** — self-contained configuration tree under `./config/stepmania_trainer_portab.json` with automatic schema validation.
+2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
+3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+
+---
+
+## Interface Snapshot (`v2.6.8` · x64)
+
+![StepMania Interface](./assets/interface_preview.svg)
+
+---
+
+## Configuration Schema (`./config/stepmania_trainer_portab.json`)
+
+```json
+{
+  "package": "stepmania-trainer-portable",
+  "target": "StepMania",
+  "version": "v2.6.8",
+  "arch": "x86_64",
+  "salt": "402078"
+}
+```
+
+## Repository Layout
+
+```text
+stepmania-trainer-portable/
+├── assets/hero.svg
+├── assets/interface_preview.svg
+├── config/stepmania_trainer_portab.json
+├── src/core_4020.cpp
+├── docs/RELEASE.md
+├── LICENSE
+└── README.md
+```
+
+---
+
+## Package Keywords & Queries
+
+`stepmania` · `stepmania v3.1.7` · `stepmania windows 11` · `stepmania x64` · `stepmania download` · `stepmania github` · `stepmania 2026` · `stepmania portable` · `stepmania setup` · `stepmania config`
