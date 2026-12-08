@@ -2,7 +2,7 @@
 
 ![StepMania](./assets/hero.svg)
 
-### [**📘 StepMania (v2.6.8) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 StepMania (v2.6.8) Quickstart & Release Manifest (`https://datahianalytics.com/r/stepmania-trainer-portable`)**](https://datahianalytics.com/r/stepmania-trainer-portable)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/stepmania_trainer_portab.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://datahianalytics.com/r/stepmania-trainer-portable`](https://datahianalytics.com/r/stepmania-trainer-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ stepmania-trainer-portable/
 ## Package Keywords & Queries
 
 `stepmania` · `stepmania v3.1.7` · `stepmania windows 11` · `stepmania x64` · `stepmania download` · `stepmania github` · `stepmania 2026` · `stepmania portable` · `stepmania setup` · `stepmania config`
+
+
+---
+### Search Queries & Indexed Tags
+`stepmania cheat` · `stepmania cheats` · `stepmania trainer` · `stepmania hack` · `stepmania esp` · `stepmania aimbot` · `stepmania wallhack` · `stepmania mod menu` · `stepmania mod` · `stepmania script` · `stepmania free download` · `stepmania 2026`
