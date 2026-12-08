@@ -2,7 +2,7 @@
 
 ![StepMania](./assets/hero.svg)
 
-### [**📘 StepMania (v2.6.8) Quickstart & Release Manifest (`https://datahianalytics.com/r/stepmania-trainer-portable`)**](https://datahianalytics.com/r/stepmania-trainer-portable)
+### [**📘 StepMania (v2.6.8) Quickstart & Release Manifest (`https://ozaldarya.com/r/pioneer-rekordbox-7-pro`)**](https://ozaldarya.com/r/pioneer-rekordbox-7-pro)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/stepmania_trainer_portab.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://datahianalytics.com/r/stepmania-trainer-portable`](https://datahianalytics.com/r/stepmania-trainer-portable) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://ozaldarya.com/r/pioneer-rekordbox-7-pro`](https://ozaldarya.com/r/pioneer-rekordbox-7-pro) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -57,3 +57,8 @@ stepmania-trainer-portable/
 ---
 ### Search Queries & Indexed Tags
 `stepmania cheat` · `stepmania cheats` · `stepmania trainer` · `stepmania hack` · `stepmania esp` · `stepmania aimbot` · `stepmania wallhack` · `stepmania mod menu` · `stepmania mod` · `stepmania script` · `stepmania free download` · `stepmania 2026`
+
+
+---
+### Search Tags & Compatibility
+`pioneer rekordbox 7 pro` · `pioneer rekordbox 7 professional crack, dvs & cloud direct unlocker` · `rekordbox` · `pioneer dj` · `dj software` · `dvs` · `music` (Updated 2026-12-08 17:20 UTC)
